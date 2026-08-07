@@ -143,11 +143,14 @@ gt(upcoming, rowname_col = "Date", groupname_col="Passed", id="upcoming_schedule
 
 #### Other planned topics are:
 
+- Moving between R and Stata
+- Markdown basics: Using Quarto and Rmarkdown
+- Database formats (parquet and more)
 - Publication-ready plots with the grammar of graphics: `{ggplot2}` and `{patchwork}`
 - Interactive dashboards: `{shiny}`, `{bslib}`, `{ggvis}`
 - Nice-to-know packages
   - Data cleaning: `{janitor}`
-  - Data summaries: `{Hmisc}`, `{skimr}`, `{modelsummary}`
+  - Data summaries: `{Hmisc}`, `{skimr}`, `{modelsummary}`, `{gtsummary}`
   - Data presentation: `{tinytable}`, `{kable}`, `{gt}`, `{gtsummary}`
 - Matching and Weighting (using `{MatchIt}` and `{WeightIt}` packages)
 - Missing data: relevant packages, including imputation via `{mice}` and combining this with `{MatchThem}`/`{WeightThem}`

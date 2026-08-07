@@ -28,22 +28,19 @@ timeline_raw <- tribble(
   "Zheer", "More tidyverse", "notes/lesson-notes/07-Tidyverse.html", "-", 
   
   "2026-05-05", "10:00:00 AM", "11:30:00 AM", "Hjørnerummet (A401-109)", 
-  "Zheer", "Handling many packages—and cross-package workflows", "notes/lesson-notes/08-Packages-and-Dependencies.html", "-", 
+  "Zheer", "Cancelled - low turnout", NA_character_, "-", 
   
   "2026-05-19", "10:00:00 AM", "11:30:00 AM", "Hjørnerummet (A401-109)", 
-  "Zheer", "Moving between R and Stata", NA_character_, "-", 
+  "Zheer", "Handling many packages—and cross-package workflows", "notes/lesson-notes/08-Packages-and-Dependencies.html", "-", 
   
   "2026-06-02", "10:00:00 AM", "11:30:00 AM", "Hjørnerummet (A401-109)", 
-  "Zheer", "Markdown basics: Using Quarto and Rmarkdown", NA_character_, "-", 
+  "Zheer", "Cancelled - leave", NA_character_, "-", 
   
   "2026-06-16", "10:00:00 AM", "11:30:00 AM", "Hjørnerummet (A401-109)", 
-  "Zheer", "Database formats (parquet and more)", NA_character_, "-",
+  "Zheer", "Cancelled - leave", NA_character_, "-",
   
-  "2026-06-17", "01:00:00 AM", "01:00:00 PM", "", 
-  "", "Intermezzo", NA_character_, "",
-  
-  "2026-08-11", "10:00:00 AM", "11:30:00 PM", "", 
-  "", "TBA", NA_character_, ""
+  "2026-08-18", "10:00:00 AM", "11:30:00 PM", "", 
+  "", "Online only - thoughts on future format", NA_character_, ""
   
 ) |>
   dplyr::mutate(

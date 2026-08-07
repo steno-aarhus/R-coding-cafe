@@ -111,7 +111,7 @@ SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Handling many packages—and cross-package workflows \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - low turnout \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT
 BEGIN:VEVENT
@@ -123,43 +123,43 @@ SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Moving between R and Stata \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Handling many packages—and cross-package workflows \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT
 BEGIN:VEVENT
 UID:126d536e-1eb6-7ff9-9f5b-da4de17e380f@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
+DTSTAMP:20260807T150000
 DTSTART:20260602T100000
 DTEND:20260602T113000
-SEQUENCE:0
+SEQUENCE:2
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Markdown basics: Using Quarto and Rmarkdown \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - leave \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT
 BEGIN:VEVENT
 UID:066fe062-cba8-8e3c-2f17-02c8cedd9875@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
+DTSTAMP:20260807T150000
 DTSTART:20260616T100000
 DTEND:20260616T113000
-SEQUENCE:0
+SEQUENCE:2
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Database formats (parquet and more) \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - leave \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT
 BEGIN:VEVENT
 UID:42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
-DTSTART:20260811T100000
-DTEND:20260811T113000
+DTSTAMP:20260807T150000
+DTSTART:20260818T100000
+DTEND:20260818T113000
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: TBA \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Online only - thoughts on future format \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:
 END:VEVENT
 END:VCALENDAR

@@ -95,7 +95,7 @@ URL:https://r-coding-cafe.zheer.dk
 DESCRIPTION:Topic: More tidyverse \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-05-05",2026-05-05 10:00:00,2026-05-05 11:30:00,"Hjørnerummet (A401-109)","Zheer","Handling many packages—and cross-package workflows","notes/lesson-notes/08-Packages-and-Dependencies.html","-","Previous","19",0,"f476c29c-ed4c-45a1-9506-0932b07f52d5@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
+"2026-05-05",2026-05-05 10:00:00,2026-05-05 11:30:00,"Hjørnerummet (A401-109)","Zheer","Cancelled - low turnout",NA,"-","Previous","19",0,"f476c29c-ed4c-45a1-9506-0932b07f52d5@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
 UID:f476c29c-ed4c-45a1-9506-0932b07f52d5@r-coding-cafe.zheer.dk
 DTSTAMP:20260207T090000
 DTSTART:20260505T100000
@@ -104,10 +104,10 @@ SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Handling many packages—and cross-package workflows \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - low turnout \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-05-19",2026-05-19 10:00:00,2026-05-19 11:30:00,"Hjørnerummet (A401-109)","Zheer","Moving between R and Stata",NA,"-","Today","21",0,"66895c35-29b0-c9f3-837e-5f7d8562ad5a@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
+"2026-05-19",2026-05-19 10:00:00,2026-05-19 11:30:00,"Hjørnerummet (A401-109)","Zheer","Handling many packages—and cross-package workflows","notes/lesson-notes/08-Packages-and-Dependencies.html","-","Previous","21",0,"66895c35-29b0-c9f3-837e-5f7d8562ad5a@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
 UID:66895c35-29b0-c9f3-837e-5f7d8562ad5a@r-coding-cafe.zheer.dk
 DTSTAMP:20260207T090000
 DTSTART:20260519T100000
@@ -116,42 +116,42 @@ SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Moving between R and Stata \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Handling many packages—and cross-package workflows \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-06-02",2026-06-02 10:00:00,2026-06-02 11:30:00,"Hjørnerummet (A401-109)","Zheer","Markdown basics: Using Quarto and Rmarkdown",NA,"-","Planned","23",0,"126d536e-1eb6-7ff9-9f5b-da4de17e380f@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
+"2026-06-02",2026-06-02 10:00:00,2026-06-02 11:30:00,"Hjørnerummet (A401-109)","Zheer","Cancelled - leave",NA,"-","Previous","23",2,"126d536e-1eb6-7ff9-9f5b-da4de17e380f@r-coding-cafe.zheer.dk","20260807T150000","BEGIN:VEVENT
 UID:126d536e-1eb6-7ff9-9f5b-da4de17e380f@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
+DTSTAMP:20260807T150000
 DTSTART:20260602T100000
 DTEND:20260602T113000
-SEQUENCE:0
+SEQUENCE:2
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Markdown basics: Using Quarto and Rmarkdown \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - leave \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-06-16",2026-06-16 10:00:00,2026-06-16 11:30:00,"Hjørnerummet (A401-109)","Zheer","Database formats (parquet and more)",NA,"-","Planned","25",0,"066fe062-cba8-8e3c-2f17-02c8cedd9875@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
+"2026-06-16",2026-06-16 10:00:00,2026-06-16 11:30:00,"Hjørnerummet (A401-109)","Zheer","Cancelled - leave",NA,"-","Previous","25",2,"066fe062-cba8-8e3c-2f17-02c8cedd9875@r-coding-cafe.zheer.dk","20260807T150000","BEGIN:VEVENT
 UID:066fe062-cba8-8e3c-2f17-02c8cedd9875@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
+DTSTAMP:20260807T150000
 DTSTART:20260616T100000
 DTEND:20260616T113000
-SEQUENCE:0
+SEQUENCE:2
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Database formats (parquet and more) \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Cancelled - leave \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-08-11",2026-08-11 10:00:00,2026-08-11 11:30:00,"","","TBA",NA,"","Planned","33",0,"42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk","20260207T090000","BEGIN:VEVENT
+"2026-08-18",2026-08-18 10:00:00,2026-08-18 11:30:00,"","","Online only - thoughts on future format",NA,"","Planned","34",0,"42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk","20260807T150000","BEGIN:VEVENT
 UID:42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk
-DTSTAMP:20260207T090000
-DTSTART:20260811T100000
-DTEND:20260811T113000
+DTSTAMP:20260807T150000
+DTSTART:20260818T100000
+DTEND:20260818T113000
 SEQUENCE:0
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: TBA \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: Online only - thoughts on future format \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:
 END:VEVENT"
