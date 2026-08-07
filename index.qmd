@@ -141,7 +141,7 @@ gt(upcoming, rowname_col = "Date", groupname_col="Passed", id="upcoming_schedule
 
 ```
 
-#### Other planned topics are:
+#### Other topic ideas are:
 
 - Moving between R and Stata
 - Markdown basics: Using Quarto and Rmarkdown
