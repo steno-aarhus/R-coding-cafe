@@ -39,7 +39,7 @@ timeline_raw <- tribble(
   "2026-06-16", "10:00:00 AM", "11:30:00 AM", "Hjørnerummet (A401-109)", 
   "Zheer", "Cancelled - leave", NA_character_, "-",
   
-  "2026-08-18", "10:00:00 AM", "11:30:00 PM", "Online only", 
+  "2026-09-01", "10:00:00 AM", "11:30:00 PM", "Online only", 
   "Zheer", "Thoughts on future format", NA_character_, ""
   
 ) |>
