@@ -40,7 +40,7 @@ timeline_raw <- tribble(
   "Zheer", "Cancelled - leave", NA_character_, "-",
   
   "2026-09-01", "10:00:00 AM", "11:30:00 PM", "Online only", 
-  "Zheer", "Thoughts on future format", NA_character_, ""
+  "Zheer", "CANCELLED: Thoughts on future format", NA_character_, ""
   
 ) |>
   dplyr::mutate(

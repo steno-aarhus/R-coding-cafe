@@ -143,7 +143,7 @@ URL:https://r-coding-cafe.zheer.dk
 DESCRIPTION:Topic: Cancelled - leave \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Hjørnerummet (A401-109)
 END:VEVENT"
-"2026-09-01",2026-09-01 10:00:00,2026-09-01 11:30:00,"Online only","Zheer","Thoughts on future format",NA,"","Planned","36",2,"42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk","20260811T160000","BEGIN:VEVENT
+"2026-09-01",2026-09-01 10:00:00,2026-09-01 11:30:00,"Online only","Zheer","CANCELLED: Thoughts on future format",NA,"","Today","36",2,"42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk","20260811T160000","BEGIN:VEVENT
 UID:42311759-a736-fd76-b224-70a50de36498@r-coding-cafe.zheer.dk
 DTSTAMP:20260811T160000
 DTSTART:20260901T100000
@@ -152,6 +152,6 @@ SEQUENCE:2
 STATUS:CONFIRMED
 SUMMARY:R Coding Café
 URL:https://r-coding-cafe.zheer.dk
-DESCRIPTION:Topic: Thoughts on future format \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
+DESCRIPTION:Topic: CANCELLED: Thoughts on future format \n\nZoom: \nhttps://us04web.zoom.us/j/73855740803?pwd=pFAlZIhlsysHGiKLk14dUCYUdXXi8R.1 \nMeeting ID: 738 5574 0803\nPasscode: m13GZQ
 LOCATION:Online only
 END:VEVENT"
